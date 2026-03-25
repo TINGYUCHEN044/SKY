@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳亭羽的個人主頁 | NPUST IEEM</title>
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #FF8A80;
+            --secondary-orange: #FFD180;
+            --bg-soft: #FFF9F9;
+            --text-dark: #4A4A4A;
+            --accent-blue: #80CBC4;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-soft);
+            color: var(--text-dark);
+            line-height: 1.8;
+            padding-bottom: 50px;
+        }
+
+        /* 頂部橫幅 */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-pink), var(--secondary-orange));
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .avatar-placeholder {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            color: var(--primary-pink);
+            border: 4px solid rgba(255,255,255,0.5);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* 主要內容區 */
+        .container {
+            max-width: 900px;
+            margin: -50px auto 0;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        h2 {
+            color: var(--primary-pink);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item {
+            border-left: 3px solid var(--secondary-orange);
+            padding-left: 15px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* 我的最愛區塊 */
+        .fav-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .fav-category {
+            background: #fff;
+            border: 1px solid #f0f0f0;
+            border-radius: 15px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .fav-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .link-list {
+            list-style: none;
+        }
+
+        .link-list li {
+            margin-bottom: 8px;
+        }
+
+        .link-list a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            background: #fdfdfd;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            transition: all 0.2s;
+        }
+
+        .link-list a:hover {
+            background: var(--primary-pink);
+            color: white;
+            transform: translateX(5px);
+            border-color: var(--primary-pink);
+        }
+
+        .emoji {
+            margin-right: 10px;
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .container { margin-top: -30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <div class="avatar-placeholder">羽</div>
+        <h1>陳亭羽</h1>
+        <p>屏東科技大學 · 工業管理系 · 大二生</p>
+    </div>
+
+    <div class="container">
+        
+        <!-- 基本資料 -->
+        <section class="card">
+            <h2>基本檔案</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">MBTI 性格</div>
+                    <div class="info-value">ENFJ (主人公) - 熱情、有感染力的領導者</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">目前就讀</div>
+                    <div class="info-value">屏科大 工管系 二年級</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">核心價值</div>
+                    <div class="info-value">熱愛生活、享受當下、重視家人</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 自我介紹文字 -->
+        <section class="card">
+            <h2>關於我</h2>
+            <p>
+                你好！我是亭羽。目前在屏科大工管系探索生產與管理的奧秘。我是一個典型的 ENFJ，喜歡與人互動，更熱愛生活中的點點滴滴。
+                在忙碌的課業之餘，我最喜歡透過「吃美食」和「追劇」來犒賞自己。每到放假，我也喜歡規劃出國旅行來拓展視野，或者簡單地與家人在陽光下走走、共享一頓豐盛的晚餐。
+            </p>
+        </section>
+
+        <!-- 我的最愛區塊 (包含外部連結) -->
+        <section class="card">
+            <h2>我的最愛 & 外部連結</h2>
+            <div class="fav-section">
+                
+                <!-- 美食分類 -->
+                <div class="fav-category">
+                    <div class="fav-title">🍜 吃貨日常</div>
+                    <ul class="link-list">
+                        <li><a href="https://www.google.com/maps/search/%E5%B1%8F%E6%9D%B1%E7%BE%8E%E9%A3%9F/" target="_blank"><span class="emoji">📍</span>屏東美食地圖</a></li>
+                        <li><a href="https://www.instagram.com/explore/tags/%E7%BE%8E%E9%A3%9F/" target="_blank"><span class="emoji">📸</span>IG 熱門美食</a></li>
+                        <li><a href="https://www.walkerland.com.tw/" target="_blank"><span class="emoji">🍴</span>窩客島食記</a></li>
+                    </ul>
+                </div>
+
+                <!-- 娛樂分類 -->
+                <div class="fav-category">
+                    <div class="fav-title">🎬 追劇時光</div>
+                    <ul class="link-list">
+                        <li><a href="https://www.netflix.com/" target="_blank"><span class="emoji">🍿</span>Netflix 影集</a></li>
+                        <li><a href="https://www.disneyplus.com/" target="_blank"><span class="emoji">🐭</span>Disney+</a></li>
+                        <li><a href="https://www.dcard.tw/f/netflix" target="_blank"><span class="emoji">💬</span>Dcard 追劇板</a></li>
+                    </ul>
+                </div>
+
+                <!-- 旅遊分類 -->
+                <div class="fav-category">
+                    <div class="fav-title">✈️ 旅行足跡</div>
+                    <ul class="link-list">
+                        <li><a href="https://www.skyscanner.com.tw/" target="_blank"><span class="emoji">🎟️</span>機票搜尋 Skyscanner</a></li>
+                        <li><a href="https://www.klook.com/" target="_blank"><span class="emoji">🗺️</span>Klook 旅遊體驗</a></li>
+                        <li><a href="https://www.agoda.com/" target="_blank"><span class="emoji">🏨</span>Agoda 訂房</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <div style="text-align: center; font-size: 0.8rem; color: #bbb;">
+        Designed with ❤️ for Ting-Yu Chen
+    </div>
+
+</body>
+</html>
